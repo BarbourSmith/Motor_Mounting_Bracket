@@ -21454,8 +21454,8 @@
             },
             {
               "atomType": "Molecule",
-              "x": 0.7,
-              "y": 0.8,
+              "x": 0.6984,
+              "y": 0.7831,
               "uniqueID": "id-92210",
               "name": "To Print",
               "ioValues": [
@@ -21529,8 +21529,8 @@
                 },
                 {
                   "atomType": "Export",
-                  "x": 0.4,
-                  "y": 0.5,
+                  "x": 0.4134,
+                  "y": 0.493,
                   "uniqueID": "id-92215",
                   "ioValues": [
                     {
@@ -21539,8 +21539,8 @@
                     },
                     {
                       "name": "File Type",
-                      "ioValue": "STL",
-                      "currentEquation": "STL"
+                      "ioValue": "STEP",
+                      "currentEquation": "STEP"
                     },
                     {
                       "name": "Resolution (dpi)",
@@ -21556,7 +21556,7 @@
                       "currentEquation": "Top Plastic"
                     }
                   ],
-                  "type": null,
+                  "type": "STEP",
                   "resolution": 96,
                   "importIndex": 0,
                   "partName": "Top Plastic"
@@ -21573,8 +21573,8 @@
                     },
                     {
                       "name": "File Type",
-                      "ioValue": "STL",
-                      "currentEquation": "STL"
+                      "ioValue": "STEP",
+                      "currentEquation": "STEP"
                     },
                     {
                       "name": "Resolution (dpi)",
@@ -21590,7 +21590,7 @@
                       "currentEquation": "Bottom Plastic"
                     }
                   ],
-                  "type": null,
+                  "type": "STEP",
                   "resolution": 96,
                   "importIndex": 0,
                   "partName": "Bottom Plastic"
@@ -21606,6 +21606,11 @@
                   "ap2Name": "geometry",
                   "ap1ID": "id-92212",
                   "ap2ID": "id-92214"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-92213",
+                  "ap2ID": "id-92211"
                 },
                 {
                   "ap2Name": "geometry",
