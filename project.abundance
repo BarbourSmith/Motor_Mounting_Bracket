@@ -20,8 +20,8 @@
     },
     {
       "atomType": "Move",
-      "x": 0.6,
-      "y": 0.2,
+      "x": 0.5873,
+      "y": 0.3437,
       "uniqueID": "id-2564",
       "ioValues": [
         {
@@ -44,8 +44,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.4015,
-      "y": 0.3099,
+      "x": 0.416,
+      "y": 0.2338,
       "uniqueID": "id-2570",
       "name": "Upper",
       "ioValues": [
@@ -16607,8 +16607,8 @@
             },
             {
               "atomType": "Move",
-              "x": 0.5245,
-              "y": 0.8423,
+              "x": 0.5291,
+              "y": 0.8282,
               "uniqueID": "id-92183",
               "ioValues": [
                 {
@@ -16617,7 +16617,8 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -5.5
+                  "ioValue": -6,
+                  "currentEquation": "-6"
                 },
                 {
                   "name": "yDist",
@@ -16711,8 +16712,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.6019,
-          "y": 0.8197,
+          "x": 0.6038,
+          "y": 0.8423,
           "uniqueID": "id-4366",
           "ioValues": [
             {
@@ -16753,6 +16754,10 @@
             },
             {
               "name": "Shape3",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape4",
               "ioValue": "__GEOMETRY_INPUT__"
             }
           ]
@@ -17123,8 +17128,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.6396,
-          "y": 0.6056,
+          "x": 0.7123,
+          "y": 0.3296,
           "uniqueID": "id-83740",
           "name": "Wire Guide",
           "topLevel": false,
@@ -21023,8 +21028,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.6204,
-          "y": 0.3803,
+          "x": 0.6098,
+          "y": 0.4873,
           "uniqueID": "id-92190",
           "ioValues": [
             {
@@ -21033,7 +21038,8 @@
             },
             {
               "name": "xDist",
-              "ioValue": 0
+              "ioValue": 60,
+              "currentEquation": "60"
             },
             {
               "name": "yDist",
@@ -21041,14 +21047,15 @@
             },
             {
               "name": "zDist",
-              "ioValue": 100
+              "ioValue": 300,
+              "currentEquation": "300"
             }
           ]
         },
         {
           "atomType": "Molecule",
-          "x": 0.5487,
-          "y": 0.5585,
+          "x": 0.4815,
+          "y": 0.6085,
           "uniqueID": "id-92191",
           "name": "Wire Guide",
           "topLevel": false,
@@ -25227,6 +25234,48 @@
             }
           ],
           "fileTypeVersion": 1
+        },
+        {
+          "atomType": "Rotate",
+          "x": 0.5556,
+          "y": 0.6704,
+          "uniqueID": "id-97294",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "x-axis degrees",
+              "ioValue": 0
+            },
+            {
+              "name": "y-axis degrees",
+              "ioValue": 0
+            },
+            {
+              "name": "z-axis degrees",
+              "ioValue": 180,
+              "currentEquation": "180"
+            }
+          ]
+        },
+        {
+          "atomType": "ExtractTag",
+          "x": 0.6951,
+          "y": 0.6817,
+          "uniqueID": "id-97300",
+          "name": "Extract Not Keep Out",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "tagIndex": 0,
+          "selectedTags": [],
+          "includeUntagged": false,
+          "notKeepOut": true
         }
       ],
       "allConnectors": [
@@ -25327,16 +25376,31 @@
         },
         {
           "ap2Name": "geometry",
+          "ap1ID": "id-92190",
+          "ap2ID": "id-97300"
+        },
+        {
+          "ap2Name": "geometry",
           "ap1ID": "id-92191",
+          "ap2ID": "id-97294"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-97294",
           "ap2ID": "id-92190"
+        },
+        {
+          "ap2Name": "Shape3",
+          "ap1ID": "id-97300",
+          "ap2ID": "id-4372"
         }
       ],
       "fileTypeVersion": 1
     },
     {
       "atomType": "Assembly",
-      "x": 0.7,
-      "y": 0.4,
+      "x": 0.7388,
+      "y": 0.569,
       "uniqueID": "id-2580",
       "ioValues": [
         {
@@ -25359,8 +25423,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.3,
-      "y": 0.5,
+      "x": 0.4861,
+      "y": 0.8592,
       "uniqueID": "id-37575",
       "name": "Lower",
       "ioValues": [
@@ -27955,8 +28019,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.1,
-      "y": 0.3,
+      "x": 0.1739,
+      "y": 0.6394,
       "uniqueID": "id-74949",
       "name": "Basic Shape",
       "topLevel": false,
@@ -30944,8 +31008,8 @@
     },
     {
       "atomType": "ExtractTag",
-      "x": 0.8,
-      "y": 0.4,
+      "x": 0.8743,
+      "y": 0.5887,
       "uniqueID": "id-915",
       "name": "Extract Tag",
       "ioValues": [
