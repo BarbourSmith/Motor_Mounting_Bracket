@@ -6,5 +6,39 @@
 
 
 
- 
+ # Motor Mounting Bracket
+
+A steerable mount for a small electric outboard. The gears and servo sit under a hood, and a keeper stops the center gear from lifting out with the motor.
+
+## Printed parts
+
+- **New:** Upper Base, Hood, Gear Keeper, Turntable, Servo Plate, and six optional Screw Hole Plugs.
+- **Same as the open version:** Shaft Gear, Servo Gear, Clamp Bracket, Wire Guide, Lower Bracket.
+
+Print the Upper Base, Hood, Gear Keeper and Turntable upside down, with the flat top on the bed. The bearing pocket in the Upper Base needs support.
+
+## Screws
+
+- 8 M3 x 12 mm: 4 for the Gear Keeper, 2 for the Servo Plate, 2 for the Hood
+- 2 M3 x 60 mm for the clamp, in place of the 50 mm ones
+
+## Assembly
+
+1. Press the bearing into the Upper Base, fasten the base to the wall, then push in the Screw Hole Plugs.
+2. Fasten the Servo Plate to the servo with the servo's own three top screws. The gear stays on the servo as before.
+3. Feed the cable down the channel behind the base, lower the servo into its bay, and fasten the plate with two screws.
+4. Set the Shaft Gear in the bearing, then fasten the Gear Keeper over it with four screws.
+5. Fasten the clamp and Turntable to the Shaft Gear with the two 60 mm screws.
+6. Slide the Hood on from the front and put in its two side screws.
+7. Center the servo, point the motor straight ahead, and close the clamp.
+
+## Servicing
+
+- **Look inside:** take out the two side screws and slide the Hood forward. The motor can stay in place.
+- **Servo:** take out the two Servo Plate screws and lift it straight up, with its gear.
+- **Center gear:** take out the motor tube, then the two clamp screws and the four Gear Keeper screws.
+
+In the model, set Hood Open on Covered Upper to 116 to see inside.
+
+
 

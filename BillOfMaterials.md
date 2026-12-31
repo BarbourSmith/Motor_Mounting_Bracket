@@ -2,14 +2,32 @@
 # Bill Of Materials 
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
-|50mm M3 Bolt|2|$0.00||
-|M2.5x6mm Bolt|17|$0.00||
-|New Item|4|$0.00||
+|1.25in screw|20|$0.00||
+|M2.5x6mm Bolt|11|$0.00||
+|12mm M3 Bolt|8|$0.00||
+|Pole Clamp (LBKYJ lighting clamp)|1|$0.00||
+|60mm M3 Bolt|2|$0.00||
+|M3 nylon-insert locknut, stainless|4|$0.00||
 |25mm M3 Bolt|4|$0.00||
-|1.25in screw|10|$0.00||
-|1/4in by 4 in Low Profile Bolt |2|$2.00|https://amzn.to/4fCtj98|
-|35mm Bearing|1|$3.39|https://amzn.to/4n8PNkd|
+|1/4in by 4 in Low Profile Bolt |4|$4.00|https://amzn.to/4fCtj98|
+|35mm Bearing|2|$6.78|https://amzn.to/4n8PNkd|
 |24 Volt Servo|1|$44.85|[Amazon](https://www.amazon.com/dp/B0DFWQD5JL?tag=maslowcnc01-20)|
-|Total: |41|$50.24| |
+|Total: |57|$55.63| |
 
 _Amazon links in this list are affiliate links to fund development_
+
+## Print in PETG
+|Part|Number Needed|
+|----|----------|
+|Upper Base|1|
+|Gear Keeper|1|
+|Servo Plate|1|
+|Servo Gear|1|
+|Hood|1|
+|Shaft Gear|1|
+|Turntable|1|
+|Clamp Bracket|1|
+|Left Screw Hole Plug|3|
+|Right Screw Hole Plug|3|
+|Wire Guide Half|2|
+|Lower Bracket|1|
