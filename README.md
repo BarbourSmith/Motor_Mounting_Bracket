@@ -26,16 +26,20 @@ Print the Upper Base, Hood, Gear Keeper and Turntable upside down, with the flat
 
 1. Press the bearing into the Upper Base, fasten the base to the wall, then push in the Screw Hole Plugs.
 2. Fasten the Servo Plate to the servo with the servo's own three top screws. The gear stays on the servo as before.
-3. Feed the cable down the channel behind the base, lower the servo into its bay, and fasten the plate with two screws.
+3. Lay the servo wire in its channel: under the servo, up behind it, and out over the back corner. Lower the servo into its bay on top of it and fasten the plate with two screws.
 4. Set the Shaft Gear in the bearing, then fasten the Gear Keeper over it with four screws.
 5. Fasten the clamp and Turntable to the Shaft Gear with the two 60 mm screws.
-6. Slide the Hood on from the front and put in its two side screws.
+6. Slide the Hood on from the front, with the wire in the notch in its back edge, and put in its two side screws.
 7. Center the servo, point the motor straight ahead, and close the clamp.
+
+## Servo wire
+
+The wire leaves at the back corner by the wall and goes up. Let it dip a little below the notch first, so rain drips off there instead of running in. The channel takes a wire up to 5 mm thick and uses about 200 mm of its length. If that leaves it too short, join an extension above the Servo Plate, where the plug stays dry under the Hood.
 
 ## Servicing
 
-- **Look inside:** take out the two side screws and slide the Hood forward. The motor can stay in place.
-- **Servo:** take out the two Servo Plate screws and lift it straight up, with its gear.
+- **Look inside:** take out the two side screws and slide the Hood forward. The motor and the servo wire can stay in place.
+- **Servo:** unplug the wire, take out the two Servo Plate screws, and lift the servo straight up with its gear and wire. Nothing has to be threaded through a hole.
 - **Center gear:** take out the motor tube, then the two clamp screws and the four Gear Keeper screws.
 
 In the model, set Hood Open on Covered Upper to 116 to see inside.
